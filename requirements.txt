@@ -1,6 +1,1 @@
-Requerimientos:
-
-1 Tener Python 3.10+
-
-2 Tener instaladas las librerías de python: datetime y keyboard.
-Nota: Si no se cuenta con estas instalar usando el comando "pip install ..." en la terminal
+keyboard
